@@ -1,7 +1,11 @@
-El presente proyecto integra las siguientes tecnologías: **MongoDB**, **Express **y **Node.js**
+El presente proyecto integra las siguientes tecnologías: **MongoDB**, **Express** y **Node.js**
 
 A mayores, se han incluido las siguientes tecnologías: 
-- **Normalize.css** para normalizar el estilo css en todos los navegadores $ npm install --save normalize.css - **Twitten Bootstrap** para mejorar el diseño correspondiente a la vista $ npm install --save bootstrap - Google fonts para utilizar una fuente moderna. + Añadir a la cabecera la siguiente línea: + Especificar en el fichero de estilos style.css a qué selectores le quiero aplicar este tipo de fuente * { font-family: 'PT Sans', sans-serif; } h1,h2,h3,h4,h5,h6 { font-family: 'Indie Flower', cursive; }
+- **Normalize.css** para normalizar el estilo css en todos los navegadores 
+    npm install --save normalize.css 
+- **Twitten Bootstrap** para mejorar el diseño correspondiente a la vista 
+    npm install --save bootstrap 
+- Google fonts para utilizar una fuente moderna. + Añadir a la cabecera la siguiente línea: + Especificar en el fichero de estilos style.css a qué selectores le quiero aplicar este tipo de fuente * { font-family: 'PT Sans', sans-serif; } h1,h2,h3,h4,h5,h6 { font-family: 'Indie Flower', cursive; }
 
 El proyecto original está subido a GitHub en el repositorio: [https://github.com/arvindr21/MEAN-Workshop/tree/master/resources/day3/examples/02.MongoExpressNode](https://github.com/arvindr21/MEAN-Workshop/tree/master/resources/day3/examples/02.MongoExpressNode)
 
